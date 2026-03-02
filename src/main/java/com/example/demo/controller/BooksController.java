@@ -1,7 +1,7 @@
 package com.example.demo.controller;
 
 import com.example.demo.model.Books;
-import com.example.demo.model.BooksDto;
+import com.example.demo.dto.BooksDto;
 import com.example.demo.model.Result;
 import com.example.demo.service.BooksService;
 import org.springframework.beans.factory.annotation.Autowired;
